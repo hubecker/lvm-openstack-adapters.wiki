@@ -4,3 +4,6 @@ Welcome to the lvm-openstack-adapters wiki!
 
 Please refer to the README.md file of the project to get instructions on how to build and use the LVM Openstack adapters.
 
+###What OpenStack platforms have been tested?
+
+IBM Cloud OpenStack Services, SUSE OpenStack Cloud, DevStack
