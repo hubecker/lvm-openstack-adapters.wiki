@@ -10,7 +10,7 @@ Please refer to the README.md file of the project to get instructions on how to 
 
 ###What OpenStack platforms have been tested?
 
-IBM Cloud OpenStack Services, SUSE OpenStack Cloud, DevStack
+IBM Cloud OpenStack Services(ICOS), SUSE OpenStack Cloud, DevStack
 
 
 
